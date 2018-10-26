@@ -5,7 +5,7 @@ Cross with ✅ when achieved
 Player
 
     •    Walk and run system
-    •    Jump bug fix 
+   ✅    Jump bug fix 
     •    Color selection, custom keys
     •    Teleportation when fail
     •    Double jump (dep. platform)
