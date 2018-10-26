@@ -1,0 +1,45 @@
+# TODO List - Colorparkour
+
+Player
+
+    •    Walk and run system
+    •    Jump bug fix 
+    •    Color selection, custom keys
+    •    Teleportation when fail
+    •    Double jump (dep. platform)
+    •    Levitation (dep. platform)
+    •    reversed gravity (dep. platform)
+    •    Low / high gravity (dep. platform)
+    •    Wall bounce (dep. platform)
+    •    Third person POV
+    •    Player appearance
+    •    Cancel rotations when at the edge of a platform
+
+Map
+
+    •    JSON Map loader
+    •    Standard white platforms
+    •    Moving platforms
+    •    Colored platforms
+    •    Reverse gravity zone 
+    •    Double jump platforms
+    •    Low gravity / high gravity platforms
+    •    Checkpoints between maps
+    •    Wall bounces platforms
+
+Game in general
+
+    •    Creating levels, ideal would be 20
+    •    Particle effects
+    •    Progression save
+
+Menu screen
+
+    •    Play button
+    •    Quit button 
+    •    Start from scratch button
+    •    Background animation
+    •    Control options
+    •    Samples amount 
+    •    Max FPS
+    •    Full screen / reduced screen
