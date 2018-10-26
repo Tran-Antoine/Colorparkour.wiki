@@ -6,7 +6,7 @@ Player
 
     •    ✅ Walk and run system
     •    ✅ Jump bug fix 
-    •    Color selection, custom keys
+    •    Color selection inventory, custom keys
     •    Teleportation when fail
     •    Double jump (dep. platform)
     •    Levitation (dep. platform)
