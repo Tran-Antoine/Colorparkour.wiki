@@ -20,7 +20,7 @@ Player
 Map
 
     •    JSON Map loader
-    •    Standard white platforms
+    •    ✅ Standard white platforms
     •    Moving platforms
     •    Colored platforms
     •    Reverse gravity zone 
