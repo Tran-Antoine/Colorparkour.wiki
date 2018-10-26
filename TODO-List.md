@@ -1,5 +1,7 @@
 # TODO List - Colorparkour
 
+Cross with ✅ when achieved
+
 Player
 
     •    Walk and run system
