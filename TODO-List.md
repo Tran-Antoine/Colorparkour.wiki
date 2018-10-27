@@ -8,7 +8,7 @@ Player
     •    ✅ Jump bug fix 
     •    Color selection inventory, custom keys
     •    ✅ Teleportation when fail
-    •    Double jump (dep. platform)
+    •    ✅ Double jump (dep. platform)
     •    Levitation (dep. platform)
     •    reversed gravity (dep. platform)
     •    Low / high gravity (dep. platform)
@@ -22,9 +22,9 @@ Map
     •    JSON Map loader
     •    ✅ Standard white platforms
     •    Moving platforms
-    •    Colored platforms
+    •    ✅ Colored platforms
     •    Reverse gravity zone 
-    •    Double jump platforms
+    •    ✅ Double jump platforms
     •    Low gravity / high gravity platforms
     •    Checkpoints between maps
     •    Wall bounces platforms
