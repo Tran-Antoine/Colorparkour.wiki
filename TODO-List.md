@@ -21,7 +21,7 @@ Map
 
     •    JSON Map loader
     •    ✅ Standard white platforms
-    •    Moving platforms
+    •    ✅ Moving platforms
     •    ✅ Colored platforms
     •    Reverse gravity zone 
     •    ✅ Double jump platforms
