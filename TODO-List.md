@@ -36,6 +36,7 @@ Game in general
     •    Creating levels, ideal would be 20
     •    Particle effects
     •    Progression save
+    •    Timer
 
 Menu screen
 
