@@ -49,3 +49,4 @@ Menu screen
 Issues
 
     •    If after the first jump your 'y' speed is < 0, you lose your double jump
+    •    Sticky platforms don't work
