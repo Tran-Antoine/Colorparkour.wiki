@@ -13,6 +13,7 @@ Player
     •    reversed gravity (dep. platform)
     •    Low / high gravity (dep. platform)
     •    Wall bounce (dep. platform)
+    •    Low friction (dep. platform)
     •    Third person POV
     •    Player appearance
     •    Cancel rotations when at the edge of a platform
@@ -28,6 +29,7 @@ Map
     •    Low gravity / high gravity platforms
     •    Checkpoints between maps
     •    Wall bounces platforms
+    •    Ice platforms
 
 Game in general
 
