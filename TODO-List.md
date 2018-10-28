@@ -47,4 +47,5 @@ Menu screen
     •    Full screen / reduced screen
 
 Issues
+
     •    If after the first jump your 'y' speed is < 0, you lose your double jump
