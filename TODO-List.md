@@ -2,6 +2,12 @@
 
 Cross with ✅ when achieved
 
+Development
+
+    •    Create javadocs
+    •    Put loggers
+
+
 Player
 
     •    ✅ Walk and run system
