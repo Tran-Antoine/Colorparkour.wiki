@@ -5,7 +5,7 @@ Cross with ✅ when achieved
 Development
 
     •    Create javadocs
-    •    Put loggers
+    •    ✅ Put loggers
 
 
 Player
