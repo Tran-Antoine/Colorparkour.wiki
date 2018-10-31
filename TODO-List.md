@@ -60,3 +60,4 @@ Issues
     •    If after the first jump your 'y' speed is < 0, you lose your double jump
     •    ✅ Sticky platforms don't work
     •    ✅ Going through the platforms
+    •    Sticky platforms keep the player in a weird way and limit movement
