@@ -43,6 +43,7 @@ Game in general
     •    Particle effects
     •    Progression save
     •    ✅ Timer
+    •    Discord Rich Presence  
 
 Menu screen
 
