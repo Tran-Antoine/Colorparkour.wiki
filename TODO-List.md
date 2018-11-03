@@ -62,3 +62,4 @@ Issues
     •    ✅ Sticky platforms don't work
     •    ✅ Going through the platforms
     •    Sticky platforms keep the player in a weird way and limit movement
+    •    If you can reach a platform without jumping or falling, it won't detect that you left the first platform. Can be solved with collision detection using raycasting
