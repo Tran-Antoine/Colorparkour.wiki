@@ -58,8 +58,8 @@ Menu screen
 
 Issues
 
-    •    If after the first jump your 'y' speed is < 0, you lose your double jump
+    •    ✅ If after the first jump your 'y' speed is < 0, you lose your double jump
     •    ✅ Sticky platforms don't work
     •    ✅ Going through the platforms
-    •    Sticky platforms keep the player in a weird way and limit movement
-    •    If you can reach a platform without jumping or falling, it won't detect that you left the first platform. Can be solved with collision detection using raycasting
+    •    ✅ Sticky platforms keep the player in a weird way and limit movement
+    •    ✅ If you can reach a platform without jumping or falling, it won't detect that you left the first platform. Can be solved with collision detection using raycasting
