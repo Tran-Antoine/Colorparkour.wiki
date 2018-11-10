@@ -47,8 +47,9 @@ Game in general
 
 Menu screen
 
-    •    Play button
-    •    Quit button 
+    •    Improve the beauty of menu screen
+    •    ✅ Play button
+    •    ✅ Quit button 
     •    Start from scratch button
     •    Background animation
     •    Control options
