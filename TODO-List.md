@@ -36,6 +36,7 @@ Map
     •    ✅ Checkpoints between maps
     •    Wall bounces platforms
     •    ✅ Ice platforms
+    •    Falling platforms 
     •    ✅ Adding skybox (texture by jmonkey tutorial)
 
 Game in general
