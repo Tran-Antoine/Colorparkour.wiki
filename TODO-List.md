@@ -4,7 +4,7 @@ Cross with ✅ when achieved
 
 Development
 
-    •    Create javadocs
+    •    ✅ Create javadocs
     •    ✅ Put loggers
 
 
@@ -12,7 +12,7 @@ Player
 
     •    ✅ Walk and run system
     •    ✅ Jump bug fix 
-    •    Color selection inventory, custom keys
+    •    ✅ Color selection inventory, ❌ custom keys
     •    ✅ Teleportation when fail
     •    ✅ Double jump (dep. platform)
     •    Levitation (dep. platform)
@@ -33,9 +33,10 @@ Map
     •    Reverse gravity zone 
     •    ✅ Double jump platforms
     •    Low gravity / high gravity platforms
-    •    Checkpoints between maps
+    •    ✅ Checkpoints between maps
     •    Wall bounces platforms
     •    ✅ Ice platforms
+    •    ✅ Adding skybox (texture by jmonkey tutorial)
 
 Game in general
 
