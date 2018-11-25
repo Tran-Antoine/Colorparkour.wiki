@@ -12,7 +12,7 @@ Player
 
     •    ✅ Walk and run system
     •    ✅ Jump bug fix 
-    •    ✅ Color selection inventory, ❌ custom keys
+    •    ✅ Color selection inventory, custom keys
     •    ✅ Teleportation when fail
     •    ✅ Double jump (dep. platform)
     •    Levitation (dep. platform)
@@ -20,8 +20,6 @@ Player
     •    Low / high gravity (dep. platform)
     •    Wall bounce (dep. platform)
     •    ✅ Low friction (dep. platform)
-    •    Third person POV
-    •    Player appearance
     •    Cancel rotations when at the edge of a platform
 
 Map
@@ -42,19 +40,19 @@ Map
 Game in general
 
     •    Creating levels, ideal would be 20
-    •    Particle effects
+    •    ✅ Particle effects (even though they look horrible for now)
     •    Progression save
     •    ✅ Timer
-    •    Discord Rich Presence  
+    •    ✅ Discord Rich Presence  
 
 Menu screen
 
-    •    Improve the beauty of menu screen
+    •    ✅ Improve the beauty of menu screen
     •    ✅ Play button
     •    ✅ Quit button 
     •    Start from scratch button
     •    Background animation
-    •    Control options
+    •    ✅ Control options
     •    Samples amount 
     •    Max FPS
     •    Full screen / reduced screen
